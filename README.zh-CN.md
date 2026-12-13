@@ -1,5 +1,11 @@
 # <img src="extension/images/md_fucsia.svg" alt="MDHR Logo" height="24" width="24" align="bottom"> Markdown Here Revival — Thunderbird 128–170 Edition
 
+[![CI](https://github.com/toskaman/markdown-here-revival/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/toskaman/markdown-here-revival/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/toskaman/markdown-here-revival?display_name=tag&sort=semver)](https://github.com/toskaman/markdown-here-revival/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/toskaman/markdown-here-revival/total)](https://github.com/toskaman/markdown-here-revival/releases)
+[![License: MIT](https://img.shields.io/github/license/toskaman/markdown-here-revival)](https://github.com/toskaman/markdown-here-revival/blob/main/LICENSE)
+[![Thunderbird 128-170](https://img.shields.io/badge/Thunderbird-128--170-blue?logo=thunderbird&logoColor=white)](https://github.com/toskaman/markdown-here-revival#compatibility)
+
 > :us: [English Version](README.md)
 
 在 Thunderbird 中编写 Markdown 邮件，发送前渲染为漂亮的 HTML。
@@ -8,7 +14,7 @@
 
 ---
 
-> **维护者的话：** 我一直在寻找一种优雅规整地撰写邮件的方式，尝试过很多邮件客户端。目前 Thunderbird 上的 Markdown Here Revival 插件是我最满意的解决方案。很遗憾，原开发者已不再更新这个插件。为了能在新版本的 Thunderbird 中继续使用，我借助 AI 对插件做了微小的兼容性修改。这个 fork 只是一个权宜之计——我非常期待有同样需求的开发者能够更专业地维护和更新这个项目。如果你正是那个人，欢迎联系我，或者直接 fork 这个项目。
+> **上一任维护者 vrpolice 的话：** 我一直在寻找一种优雅规整地撰写邮件的方式，尝试过很多邮件客户端。目前 Thunderbird 上的 Markdown Here Revival 插件是我最满意的解决方案。很遗憾，原开发者已不再更新这个插件。为了能在新版本的 Thunderbird 中继续使用，我借助 AI 对插件做了微小的兼容性修改。这个 fork 只是一个权宜之计——我非常期待有同样需求的开发者能够更专业地维护和更新这个项目。如果你正是那个人，欢迎联系我，或者直接 fork 这个项目。
 
 ---
 
@@ -30,11 +36,15 @@ Rob Lemley（GitLab 用户名 JFX）fork 了原始项目，专注于 Thunderbird
 
 Markdown Here Revival 从 4.0.0 到 4.0.12 版本一直支持 Thunderbird 128–150。
 
-### 第三代：本项目（2026–）
+### 第三代：[vrpolice fork](https://github.com/vrpolice/markdown-here-revival)（2026）
 
 Thunderbird 157 于 2026 年 9 月 30 日发布。第二代项目将 `strict_max_version` 限制在了 `150.*`，导致无法在 Thunderbird 151 及以上版本安装。
 
-本项目声明可安装至 **Thunderbird 170**。已对照 Thunderbird 161.0 源码核对撰写窗口和发送接口，后续版本的兼容性取决于这些内部接口是否继续可用。
+该 fork 声明可安装至 **Thunderbird 170**。已对照 Thunderbird 161.0 源码核对撰写窗口和发送接口，后续版本的兼容性取决于这些内部接口是否继续可用。
+
+### 第四代：本项目 — [Copper](https://github.com/toskaman)（2026–）
+
+项目现由 Copper 在 [github.com/toskaman/markdown-here-revival](https://github.com/toskaman/markdown-here-revival) 维护：针对 Thunderbird 162 的兼容加固、自适应深色预览窗格，以及本仓库、发布与文档。扩展 ID 保持不变，设置可直接沿用。由于更新地址已变更，4.0.36 及更早版本需按下方说明手动安装一次 4.0.37。
 
 ---
 
@@ -42,7 +52,7 @@ Thunderbird 157 于 2026 年 9 月 30 日发布。第二代项目将 `strict_max
 
 | 扩展版本 | Thunderbird 版本 |
 |----------|-----------------|
-| 4.0.33 – 4.0.36 | **128.0 – 170.\*** |
+| 4.0.33 – 4.0.37 | **128.0 – 170.\*** |
 | 4.0.30 – 4.0.32 | 128.0 – 160.* |
 | 4.0.29 | 128.0 – 156.* |
 | 4.0.27 – 4.0.28 | 128.0 – 155.* |
@@ -60,7 +70,7 @@ Thunderbird 157 于 2026 年 9 月 30 日发布。第二代项目将 `strict_max
 
 ### 从 XPI 文件安装
 
-使用 4.0.34 或更早版本的用户需手动安装一次 4.0.36 或更高版本。之后，Thunderbird 会根据附加组件更新设置从 GitHub Releases 检查更新。
+使用 4.0.36 或更早版本的用户需手动安装一次 4.0.37 或更高版本。之后，Thunderbird 会根据附加组件更新设置从 GitHub Releases 检查更新。
 
 1. 从 [Releases](../../releases) 页面下载 `markdown-here-revival.xpi`
 2. 打开 Thunderbird → 菜单 → **Add-ons and Themes**
@@ -120,7 +130,7 @@ Thunderbird 157 于 2026 年 9 月 30 日发布。第二代项目将 `strict_max
 ## 构建
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/toskaman/markdown-here-revival.git
 cd markdown-here-revival
 npm install
 make vendored    # 复制/打包 vendor 依赖
@@ -142,6 +152,8 @@ npm run build
 ```
 Copyright (c) 2012–2019 Adam Pritchard
 Copyright (c) 2021–2025 Rob Lemley
+Copyright (c) 2026 vrpolice
+Copyright (c) 2026 Copper
 ```
 
 所有源代码（`extension/` 目录，图标除外）使用 **MIT License**。完整文本见 [LICENSE](LICENSE)。
@@ -172,12 +184,14 @@ MPL-2.0 是一种文件级别的 copyleft 许可证：修改 MPL 许可的源文
 
 ## 致谢
 
-- **Adam Pritchard** — 创建了 [Markdown Here](https://markdown-here.com/)
+- **Adam Pritchard** — 创建了 [Markdown Here](https://markdown-here.com/)（[GitHub](https://github.com/adam-p/markdown-here)）
 - **Rob Lemley (JFX)** — 创建了 [Markdown Here Revival](https://gitlab.com/jfx2006/markdown-here-revival)，使其在现代 Thunderbird 上运行
+- **vrpolice** — 上一代 fork 维护者，Thunderbird 151+ 兼容性（[GitHub](https://github.com/vrpolice/markdown-here-revival)）
+- **Copper** — 现任维护者，Thunderbird 162 加固与深色预览窗格（[GitHub](https://github.com/toskaman)）
 - **Gregory K.** — 4.0 版本的新图标
 - **Cliff Brake** — 修复了 4.0.12 版本中 Thunderbird 148+ 的兼容性问题
 - 所有翻译者和社区贡献者
 
 ---
 
-*这不是原始 Markdown Here Revival 项目的官方仓库。官方项目托管在 [GitLab](https://gitlab.com/jfx2006/markdown-here-revival)。*
+*这不是原始 Markdown Here Revival 项目的官方仓库。官方项目托管在 [GitLab](https://gitlab.com/jfx2006/markdown-here-revival)。上一代 fork 由 [vrpolice](https://github.com/vrpolice/markdown-here-revival) 维护（GitHub）；本 fork 由 [Copper](https://github.com/toskaman) 维护。*

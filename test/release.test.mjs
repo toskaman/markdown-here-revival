@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises"
 import test from "node:test"
 
 test("GitHub update manifest matches the release XPI", async () => {
-  const root = "https://github.com/vrpolice/markdown-here-revival/releases"
+  const root = "https://github.com/toskaman/markdown-here-revival/releases"
   const file = "markdown-here-revival.xpi"
   const [source, metadata, bytes] = await Promise.all([
     readFile("extension/manifest.json", "utf8"),

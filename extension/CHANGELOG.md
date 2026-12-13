@@ -1,5 +1,27 @@
 # Changelog
 
+## [4.0.37]
+
+### Added
+
+- Transfer maintenance to Copper
+  ([toskaman/markdown-here-revival](https://github.com/toskaman/markdown-here-revival)).
+  Updates now come from this repository; the extension ID is unchanged.
+  Install 4.0.37 manually once if upgrading from 4.0.36 or earlier, because
+  the old update URL pointed at the previous fork by
+  [vrpolice](https://github.com/vrpolice/markdown-here-revival).
+- Make the compose preview pane follow the Thunderbird color scheme: dark
+  themes get a dark pane with readable light text, while sent email keeps
+  explicit light-scheme styles.
+
+### 中文
+
+- 项目维护权转移至 Copper
+  （[toskaman/markdown-here-revival](https://github.com/toskaman/markdown-here-revival)）。
+  更新改由本仓库提供，扩展 ID 不变。由于旧更新地址指向上一代 fork
+  （[vrpolice](https://github.com/vrpolice/markdown-here-revival)），4.0.36 及更早版本的用户需手动安装一次 4.0.37。
+- 撰写窗口预览窗格跟随 Thunderbird 配色：深色主题下窗格为深色且文字可读，发送邮件仍使用显式浅色样式。
+
 ## [4.0.36]
 
 ### Fixed

@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 XPI = ROOT / 'web-ext-artifacts/markdown-here-revival.xpi'
-RELEASES = 'https://github.com/vrpolice/markdown-here-revival/releases'
+RELEASES = 'https://github.com/toskaman/markdown-here-revival/releases'
 
 
 def main():
