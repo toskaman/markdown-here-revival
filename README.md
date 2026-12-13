@@ -19,6 +19,8 @@ GFM tables, syntax highlighting, LaTeX math, emoji autocomplete, and a live prev
 > **Disclaimer:** This is an independent fork, maintained separately from the upstream project. Bug reports and feature requests should be directed to this fork's [issue tracker](../../issues), not to the original authors. The upstream maintainers are not responsible for any changes or issues introduced here. If the original authors have concerns, they are welcome to [reach out](../../issues).
 >
 > **Current maintainer:** [Copper](https://github.com/toskaman) now maintains this fork at [toskaman/markdown-here-revival](https://github.com/toskaman/markdown-here-revival) — Thunderbird 162 hardening and a dark-adaptive preview pane included. The previous fork by [vrpolice](https://github.com/vrpolice/markdown-here-revival) remains available on GitHub.
+>
+> **Scope:** This repository is a maintenance update of this fork for current Thunderbird versions (128–170) only. It is not a takeover of Markdown Here, Markdown Here Revival, or the previous fork, and it does not speak for upstream. Full credit stays with the original authors (see Acknowledgements).
 
 ---
 
